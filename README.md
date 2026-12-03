@@ -11,7 +11,9 @@
 3. รันคำสั่ง:
    ```bash
    docker-compose up -d
-   ผลการทดสอบการทำงาน
+   ผลการทดสอบการทำงาน lab 1
+![CH4-1](./ch4-1.png) 
+   
 ภาพแสดงสถานะระบบตอนปกติ (Online)
 ![CH4 Online](./ch4online.png)
 
